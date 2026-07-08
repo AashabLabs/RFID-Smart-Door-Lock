@@ -1,10 +1,10 @@
 # RFID-Smart-Door-Lock
 
-##🔐 RFID Smart Door Lock using Arduino Nano
+🔐 RFID Smart Door Lock using Arduino Nano
 
 An RFID-based smart door lock system built using an Arduino Nano, RC522 RFID reader, and SG90 servo motor. The system allows access only to authorized RFID cards or key tags, making it a simple and affordable security solution for educational and home automation projects.
 
-##📌 Features
+📌 Features
 
 - RFID-based authentication
 - Automatic door locking and unlocking
@@ -13,7 +13,7 @@ An RFID-based smart door lock system built using an Arduino Nano, RC522 RFID rea
 - Easy to build and customize
 - Low-cost hardware
 
-##🛠️ Hardware Used
+#🛠️ Hardware Used
 
 - Arduino Nano
 - RC522 RFID Reader
@@ -25,13 +25,13 @@ An RFID-based smart door lock system built using an Arduino Nano, RC522 RFID rea
 - Jumper Wires
 - 5V Power Supply
 
-##💻 Software Requirements
+💻 Software Requirements
 
 - Arduino IDE
 - MFRC522 Library
 - Servo Library
 
-##🔌 Circuit Connections
+🔌 Circuit Connections
 
 RC522 to Arduino Nano
 
@@ -51,7 +51,7 @@ Signal| D3
 VCC| 5V
 GND| GND
 
-##🚀 Getting Started
+🚀 Getting Started
 
 1. Download or clone this repository.
 2. Open the Arduino code in Arduino IDE.
@@ -61,7 +61,6 @@ GND| GND
 6. Scan an authorized RFID card to unlock the door.
 
 
-##
 🔮 Future Improvements
 
 - OLED display
