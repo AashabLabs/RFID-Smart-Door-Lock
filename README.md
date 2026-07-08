@@ -61,6 +61,7 @@ GND| GND
 6. Scan an authorized RFID card to unlock the door.
 
 
+
 🔮 Future Improvements
 
 - OLED display
