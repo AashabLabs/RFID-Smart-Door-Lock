@@ -61,6 +61,11 @@ GND| GND
 6. Scan an authorized RFID card to unlock the door.
 
 
+Before using the code
+You must replace:
+byte authorizedUID[4] = {0xDE, 0xAD, 0xBE, 0xEF};
+with the UID of your own RFID card. You can first upload the DumpInfo example from the MFRC522 library to read your card's UID.
+
 
 🔮 Future Improvements
 
