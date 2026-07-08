@@ -13,7 +13,7 @@ An RFID-based smart door lock system built using an Arduino Nano, RC522 RFID rea
 - Easy to build and customize
 - Low-cost hardware
 
-#🛠️ Hardware Used
+🛠️ Hardware Used
 
 - Arduino Nano
 - RC522 RFID Reader
